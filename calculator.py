@@ -1,2 +1,5 @@
 def add(a, b): 
-    return a - b #New change in main
+    return a + b
+
+def multiply(a, b): 
+    return a * b 

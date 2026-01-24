@@ -17,6 +17,7 @@ pipeline {
             steps {
                 // Creates the calculator-1.0.0.whl file
                 bat 'pip install wheel'
+                bat 'pip install setuptools wheel'
                 bat 'python setup.py bdist_wheel'
             }
         }

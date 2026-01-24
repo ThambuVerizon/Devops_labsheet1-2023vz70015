@@ -12,3 +12,4 @@ def divide(a, b):
         return None 
     return a / b
  
+ # After scheduling automated build in Jenkins CI/CD pipeline
